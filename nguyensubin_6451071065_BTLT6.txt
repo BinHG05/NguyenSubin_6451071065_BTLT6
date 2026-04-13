@@ -1,0 +1,16 @@
+Github Link: https://github.com/[Your_Username]/NguyenSubin_6451071065_BTLT6
+
+---
+LƯU Ý DÀNH CHO SINH VIÊN (NguyenSubin - 6451071065):
+Thư mục bài làm đã được khởi tạo Git local và commit đầy đủ code cho 15 bài.
+Để nộp bài, bạn hãy thực hiện các bước sau để đưa code lên GitHub:
+
+1. Đăng nhập vào GitHub và tạo một Repository mới có tên chính xác là:
+   NguyenSubin_6451071065_BTLT6
+
+2. Mở Terminal / CMD tại thư mục hiện tại (d:\lap_trinh_di_dong\nguyensubin_6451071065_BTLT6) và chạy lần lượt các lệnh sau:
+   git branch -M main
+   git remote add origin https://github.com/[Your_Username]/NguyenSubin_6451071065_BTLT6.git
+   git push -u origin main
+
+3. Thay [Your_Username] ở dòng đầu tiên bằng username GitHub của bạn, lưu file này lại và nộp lên LMS.

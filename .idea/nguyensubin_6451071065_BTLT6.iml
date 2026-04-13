@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <excludeFolder url="file://$MODULE_DIR$/1/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/1/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/1/build" />
+      <excludeFolder url="file://$MODULE_DIR$/10/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/10/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/10/build" />
+      <excludeFolder url="file://$MODULE_DIR$/11/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/11/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/11/build" />
+      <excludeFolder url="file://$MODULE_DIR$/12/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/12/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/12/build" />
+      <excludeFolder url="file://$MODULE_DIR$/13/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/13/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/13/build" />
+      <excludeFolder url="file://$MODULE_DIR$/14/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/14/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/14/build" />
+      <excludeFolder url="file://$MODULE_DIR$/15/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/15/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/15/build" />
+      <excludeFolder url="file://$MODULE_DIR$/2/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/2/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/2/build" />
+      <excludeFolder url="file://$MODULE_DIR$/3/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/3/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/3/build" />
+      <excludeFolder url="file://$MODULE_DIR$/4/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/4/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/4/build" />
+      <excludeFolder url="file://$MODULE_DIR$/5/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/5/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/5/build" />
+      <excludeFolder url="file://$MODULE_DIR$/6/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/6/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/6/build" />
+      <excludeFolder url="file://$MODULE_DIR$/7/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/7/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/7/build" />
+      <excludeFolder url="file://$MODULE_DIR$/8/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/8/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/8/build" />
+      <excludeFolder url="file://$MODULE_DIR$/9/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/9/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/9/build" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>

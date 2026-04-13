@@ -8,7 +8,10 @@ class HomeScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final products = List.generate(10, (i) => Product('Product $i', (i + 1) * 100.0));
+    final products = List.generate(
+      10,
+      (i) => Product('Product $i', (i + 1) * 100.0),
+    );
     return Scaffold(
       appBar: const StudentAppBar(title: 'Products'),
       body: ListView.builder(
@@ -18,9 +21,12 @@ class HomeScreen extends StatelessWidget {
           return Card(
             child: ListTile(
               title: Text(p.name),
-              subtitle: Text('$${p.price}'),
+              subtitle: Text('${p.price}'),
               onTap: () {
-                Navigator.push(context, MaterialPageRoute(builder: (_) => DetailScreen(product: p)));
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (_) => DetailScreen(product: p)),
+                );
               },
             ),
           );

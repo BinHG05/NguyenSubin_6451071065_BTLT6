@@ -11,7 +11,10 @@ class DetailScreen extends StatelessWidget {
     return Scaffold(
       appBar: const StudentAppBar(title: 'Detail Screen'),
       body: Center(
-        child: Text('Name: ${product.name}\Price: $${product.price}', style: const TextStyle(fontSize: 24)),
+        child: Text(
+          'Name: ${product.name}\Price: ${product.price}',
+          style: const TextStyle(fontSize: 24),
+        ),
       ),
     );
   }
